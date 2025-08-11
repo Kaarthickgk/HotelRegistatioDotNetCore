@@ -1,0 +1,8 @@
+﻿################################################################################
+# This .gitignore file was automatically created by Microsoft(R) Visual Studio.
+################################################################################
+
+/.vs
+/HotelRegistration/bin/Debug/net8.0
+/HotelRegistration/obj
+/HotelRegistration/.vs/HotelRegistration
